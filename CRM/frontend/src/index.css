@@ -1,0 +1,58 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Body */
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: linear-gradient(
+    135deg,
+    #0a0a0a 0%,
+    #111111 35%,
+    #1a1a1a 70%,
+    #0f0f0f 100%
+  );
+  color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Root */
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111111;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444444;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666666;
+}
+
+/* Selection */
+::selection {
+  background: #ffffff;
+  color: #000000;
+}

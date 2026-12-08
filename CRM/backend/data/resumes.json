@@ -1,0 +1,190 @@
+[
+    {
+        "resume_id": "685a8448-357f-4a9a-ac0a-ccf5f21b7c26",
+        "candidate_id": 8,
+        "filename": "Rohit CV Resume (1).pdf (1).pdf",
+        "file_path": "uploads\\41b37221-45d3-4853-8dae-4c33089d0210.pdf",
+        "uploaded_at": "2026-08-23T20:20:23.853630",
+        "extracted_text": "ASPIRING ML ENGINEER \nPEDIREDLA ROHIT\nSAI SAMPATH\nSKILLS\nEDUCATION\n \nPROFILE INFO\n \nPERSONAL\n Creativity\nNegotiation\nCritical Thinking\nLeadership\n2024- 2028\nB.TECH IN COMPUTER SCIENCE ENGINEERING \nAndhra University college of engineering,Visakhapatnam \nPresent - CGPA:9.32\n2022 - 2024\nINTERMEDIATE (MPC)\nBoard of Intermediate Education,Andhra Pradesh(BIEAP) \nNaryana junior college,Shanti nagar,Visakhapatnam \nPercentage - 95.0%\n2022\nSECONDARY SCHOOL CERTIFICATE (SSC)\nCentral Board of Secondary Education, Andhra Pradesh \nDr.KKR Gowtham School,Chinnamushidiwada,Visakhapatnam \nPercentage - 92.0%\nPROFESSIONAL\n Languages - Python, C++, Java, HTML, CSS, Machine Learning\n Datbases - Mysql, SQL lite\n Tools - Git,Vscode, Anaconda, Streamlit, YOLOV5, linux\n Framework - React.js\nEmail\nGithub\nLinkedin\nI am a Computer Science student at Andhra University College of Engineering, Andhra University, aspiring\nto become a Machine Learning Engineer and a Web Developer. I have a strong enthusiasm for\nmathematics, data analysis, and working with training datasets, which form the foundation of machine\nlearning models. I enjoy exploring how mathematical concepts and algorithms can be applied to build\nintelligent systems and solve real-world problems. I am currently developing my skills in Python,\nmachine learning, and data-driven technologies through practical projects and continuous learning.\n\n \nS AI SA M P AT H \n \n \nS A I SA MPA T H \nCONTACT\n \nACHIEVEMENT\n+91 9392433432\nrohitsaisampath1821@gmail.com\nSujatha Nagar,Pendurthi,Visakhapatnam\n Developed interactive machine learning web applications using Streamlit,\nintegrating Python-based models with a user-friendly interface\nGained practical experience in Linux environments for AI/ML workflows, including\ncommand-line operations and environment management\nParticipated in a Technical Hackathon at Andhra University, collaborating with a\nteam to design and present a technology-based solution within a limited time.\nParticipated in Problem solving through c++ and got shortlisted for final round by\nprogram conducted by IITBombay through Bodhitree",
+        "skills": [],
+        "job_matches": [
+            {
+                "job_id": 3,
+                "job_title": "AI/ML Engineer",
+                "similarity": 0.1839,
+                "similarity_percentage": 18.39,
+                "priority": 4,
+                "demand": 5,
+                "required_skills": "Python, Machine Learning, NumPy, Pandas, Scikit-learn"
+            },
+            {
+                "job_id": 2,
+                "job_title": "Backend Developer",
+                "similarity": 0.0669,
+                "similarity_percentage": 6.69,
+                "priority": 5,
+                "demand": 4,
+                "required_skills": "Python, Flask, SQL, REST API"
+            },
+            {
+                "job_id": 4,
+                "job_title": "Data Analyst",
+                "similarity": 0.0611,
+                "similarity_percentage": 6.11,
+                "priority": 3,
+                "demand": 3,
+                "required_skills": "Python, SQL, Pandas, Excel, Power BI"
+            },
+            {
+                "job_id": 1,
+                "job_title": "Frontend Developer",
+                "similarity": 0.0335,
+                "similarity_percentage": 3.35,
+                "priority": 5,
+                "demand": 5,
+                "required_skills": "React, JavaScript, HTML, CSS, Tailwind"
+            }
+        ]
+    },
+    {
+        "resume_id": "288d5be7-2896-4681-9247-7af1f98bf802",
+        "candidate_id": 5,
+        "filename": "Rohit CV Resume (1).pdf.pdf",
+        "file_path": "uploads\\5f6ae4a7-18ae-48b7-be69-230d445bdd90.pdf",
+        "uploaded_at": "2026-08-23T20:26:07.048242",
+        "extracted_text": "ASPIRING ML ENGINEER \nPEDIREDLA ROHIT\nSAI SAMPATH\nSKILLS\nEDUCATION\n \nPROFILE INFO\n \nPERSONAL\n Creativity\nNegotiation\nCritical Thinking\nLeadership\n2024- 2028\nB.TECH IN COMPUTER SCIENCE ENGINEERING \nAndhra University college of engineering,Visakhapatnam \nPresent - CGPA:9.27\n2022 - 2024\nINTERMEDIATE (MPC)\nBoard of Intermediate Education,Andhra Pradesh(BIEAP) \nNaryana junior college,Shanti nagar,Visakhapatnam \nPercentage - 95.0%\n2022\nSECONDARY SCHOOL CERTIFICATE (SSC)\nCentral Board of Secondary Education, Andhra Pradesh \nDr.KKR Gowtham School,Chinnamushidiwada,Visakhapatnam \nPercentage - 92.0%\nPROFESSIONAL\n Languages - Python, C++, Java, HTML, CSS, Machine Learning\n Datbases - Mysql, SQL lite\n Tools - Git,Vscode, Anaconda, Streamlit, YOLOV5, linux\n Framework - React.js\nEmail\nGithub\nLinkedin\nI am a Computer Science student at Andhra University College of Engineering, Andhra University, aspiring\nto become a Machine Learning Engineer. I have a strong enthusiasm f or mathematics, data analysis,\nand working with training datasets, which form the foundation of machine learning models. I enjoy\nexploring how mathematical concepts and algorithms can be applied to build intelligent systems and\nsolve real-world problems. I am currently developing my skills in Python, machine learning, and data-\ndriven technologies through practical projects and continuous learning.\n\nP ED IRED\nROgithub\nGIT\n \nS AI SA M P AT H \n \n \nS A I SA MPA T H \nPROJECTS\nCONTACT\n \nACHIVEMENT \nFINTECH WEB APP UI\nDeveloped a modern financial dashboard interface that simulates a digital banking platform\nfor managing financial data such as account balances, transactions, and analytics. Designed a\nclean, responsive UI with an organized navigation system and dashboard layout to improve\nuser experience and datavisualization.Focused on building a scalable frontend structure\nsuitable for fintech applications.\nTech Stack:\n HTML5, CSS3, JavaScript, Responsive Web Design, UI/UX Design\nCUSTOM OBJECT DETECTION\nThe application is designed with a modern and responsive user interface. The system allows\nusers to capture images through the webcamera interface,after which the image can be\nprocessed by theYOLOv5 backend model to perform object detection. The application\nstructure is designed in a way that the Streamlit frontend communicates with the deep learning\nbackend,enablingreal-timecomputervisionfunctionalitythroughasimple and user-friendly\nweb interface.\nTech Stack:\nStreamlit,Python, Render (Deployment),AnacondaEnvironment,Visual Studio Code (VS Code),\nBase64Encoding, Custom CSS.\n+91 9392433432\nrohitsaisampath1821@gmail.com\nSujatha Nagar,Pendurthi,Visakhapatnam\n Developed interactive machine learning web applications using Streamlit,\nintegrating Python-based models with a user-friendly interface\nGained practical experience in Linux environments for AI/ML workflows, including\ncommand-line operations and environment management\nParticipated in a Technical Hackathon at Andhra University, collaborating with a\nteam to design and present a technology-based solution within a limited time.\nP ED IRED\ngithubGIT",
+        "skills": [],
+        "job_matches": [
+            {
+                "job_id": 3,
+                "job_title": "AI/ML Engineer",
+                "similarity": 0.1595,
+                "similarity_percentage": 15.95,
+                "priority": 4,
+                "demand": 5,
+                "required_skills": "Python, Machine Learning, NumPy, Pandas, Scikit-learn"
+            },
+            {
+                "job_id": 2,
+                "job_title": "Backend Developer",
+                "similarity": 0.0629,
+                "similarity_percentage": 6.29,
+                "priority": 5,
+                "demand": 4,
+                "required_skills": "Python, Flask, SQL, REST API"
+            },
+            {
+                "job_id": 4,
+                "job_title": "Data Analyst",
+                "similarity": 0.0574,
+                "similarity_percentage": 5.74,
+                "priority": 3,
+                "demand": 3,
+                "required_skills": "Python, SQL, Pandas, Excel, Power BI"
+            },
+            {
+                "job_id": 1,
+                "job_title": "Frontend Developer",
+                "similarity": 0.0378,
+                "similarity_percentage": 3.78,
+                "priority": 5,
+                "demand": 5,
+                "required_skills": "React, JavaScript, HTML, CSS, Tailwind"
+            }
+        ]
+    },
+    {
+        "resume_id": "03c534be-a04f-46c6-bf28-c090150ab438",
+        "candidate_id": 2,
+        "filename": "Rohit CV Resume (1).pdf.pdf",
+        "file_path": "uploads\\5344e482-487b-4b08-bc35-176028b79367.pdf",
+        "uploaded_at": "2026-08-25T19:25:09.565163",
+        "extracted_text": "ASPIRING ML ENGINEER \nPEDIREDLA ROHIT\nSAI SAMPATH\nSKILLS\nEDUCATION\n \nPROFILE INFO\n \nPERSONAL\n Creativity\nNegotiation\nCritical Thinking\nLeadership\n2024- 2028\nB.TECH IN COMPUTER SCIENCE ENGINEERING \nAndhra University college of engineering,Visakhapatnam \nPresent - CGPA:9.27\n2022 - 2024\nINTERMEDIATE (MPC)\nBoard of Intermediate Education,Andhra Pradesh(BIEAP) \nNaryana junior college,Shanti nagar,Visakhapatnam \nPercentage - 95.0%\n2022\nSECONDARY SCHOOL CERTIFICATE (SSC)\nCentral Board of Secondary Education, Andhra Pradesh \nDr.KKR Gowtham School,Chinnamushidiwada,Visakhapatnam \nPercentage - 92.0%\nPROFESSIONAL\n Languages - Python, C++, Java, HTML, CSS, Machine Learning\n Datbases - Mysql, SQL lite\n Tools - Git,Vscode, Anaconda, Streamlit, YOLOV5, linux\n Framework - React.js\nEmail\nGithub\nLinkedin\nI am a Computer Science student at Andhra University College of Engineering, Andhra University, aspiring\nto become a Machine Learning Engineer. I have a strong enthusiasm f or mathematics, data analysis,\nand working with training datasets, which form the foundation of machine learning models. I enjoy\nexploring how mathematical concepts and algorithms can be applied to build intelligent systems and\nsolve real-world problems. I am currently developing my skills in Python, machine learning, and data-\ndriven technologies through practical projects and continuous learning.\n\nP ED IRED\nROgithub\nGIT\n \nS AI SA M P AT H \n \n \nS A I SA MPA T H \nPROJECTS\nCONTACT\n \nACHIVEMENT \nFINTECH WEB APP UI\nDeveloped a modern financial dashboard interface that simulates a digital banking platform\nfor managing financial data such as account balances, transactions, and analytics. Designed a\nclean, responsive UI with an organized navigation system and dashboard layout to improve\nuser experience and datavisualization.Focused on building a scalable frontend structure\nsuitable for fintech applications.\nTech Stack:\n HTML5, CSS3, JavaScript, Responsive Web Design, UI/UX Design\nCUSTOM OBJECT DETECTION\nThe application is designed with a modern and responsive user interface. The system allows\nusers to capture images through the webcamera interface,after which the image can be\nprocessed by theYOLOv5 backend model to perform object detection. The application\nstructure is designed in a way that the Streamlit frontend communicates with the deep learning\nbackend,enablingreal-timecomputervisionfunctionalitythroughasimple and user-friendly\nweb interface.\nTech Stack:\nStreamlit,Python, Render (Deployment),AnacondaEnvironment,Visual Studio Code (VS Code),\nBase64Encoding, Custom CSS.\n+91 9392433432\nrohitsaisampath1821@gmail.com\nSujatha Nagar,Pendurthi,Visakhapatnam\n Developed interactive machine learning web applications using Streamlit,\nintegrating Python-based models with a user-friendly interface\nGained practical experience in Linux environments for AI/ML workflows, including\ncommand-line operations and environment management\nParticipated in a Technical Hackathon at Andhra University, collaborating with a\nteam to design and present a technology-based solution within a limited time.\nP ED IRED\ngithubGIT",
+        "skills": [],
+        "job_matches": [
+            {
+                "job_id": 3,
+                "job_title": "AI/ML Engineer",
+                "similarity": 0.1595,
+                "similarity_percentage": 15.95,
+                "priority": 4,
+                "demand": 5,
+                "required_skills": "Python, Machine Learning, NumPy, Pandas, Scikit-learn"
+            },
+            {
+                "job_id": 2,
+                "job_title": "Backend Developer",
+                "similarity": 0.0629,
+                "similarity_percentage": 6.29,
+                "priority": 5,
+                "demand": 4,
+                "required_skills": "Python, Flask, SQL, REST API"
+            },
+            {
+                "job_id": 4,
+                "job_title": "Data Analyst",
+                "similarity": 0.0574,
+                "similarity_percentage": 5.74,
+                "priority": 3,
+                "demand": 3,
+                "required_skills": "Python, SQL, Pandas, Excel, Power BI"
+            },
+            {
+                "job_id": 1,
+                "job_title": "Frontend Developer",
+                "similarity": 0.0378,
+                "similarity_percentage": 3.78,
+                "priority": 5,
+                "demand": 5,
+                "required_skills": "React, JavaScript, HTML, CSS, Tailwind"
+            }
+        ]
+    },
+    {
+        "resume_id": "5d4f927d-7779-4011-9102-9073b6c419b7",
+        "candidate_id": 8,
+        "filename": "Rohit CV Resume (1).pdf (1).pdf",
+        "file_path": "uploads\\50aa1656-e1e1-43a3-9e1b-96a748037364.pdf",
+        "uploaded_at": "2026-11-29T19:27:33.613762",
+        "extracted_text": "ASPIRING ML ENGINEER \nPEDIREDLA ROHIT\nSAI SAMPATH\nSKILLS\nEDUCATION\n \nPROFILE INFO\n \nPERSONAL\n Creativity\nNegotiation\nCritical Thinking\nLeadership\n2024- 2028\nB.TECH IN COMPUTER SCIENCE ENGINEERING \nAndhra University college of engineering,Visakhapatnam \nPresent - CGPA:9.32\n2022 - 2024\nINTERMEDIATE (MPC)\nBoard of Intermediate Education,Andhra Pradesh(BIEAP) \nNaryana junior college,Shanti nagar,Visakhapatnam \nPercentage - 95.0%\n2022\nSECONDARY SCHOOL CERTIFICATE (SSC)\nCentral Board of Secondary Education, Andhra Pradesh \nDr.KKR Gowtham School,Chinnamushidiwada,Visakhapatnam \nPercentage - 92.0%\nPROFESSIONAL\n Languages - Python, C++, Java, HTML, CSS, Machine Learning\n Datbases - Mysql, SQL lite\n Tools - Git,Vscode, Anaconda, Streamlit, YOLOV5, linux\n Framework - React.js\nEmail\nGithub\nLinkedin\nI am a Computer Science student at Andhra University College of Engineering, Andhra University, aspiring\nto become a Machine Learning Engineer and a Web Developer. I have a strong enthusiasm for\nmathematics, data analysis, and working with training datasets, which form the foundation of machine\nlearning models. I enjoy exploring how mathematical concepts and algorithms can be applied to build\nintelligent systems and solve real-world problems. I am currently developing my skills in Python,\nmachine learning, and data-driven technologies through practical projects and continuous learning.\n\n \nS AI SA M P AT H \n \n \nS A I SA MPA T H \nCONTACT\n \nACHIEVEMENT\n+91 9392433432\nrohitsaisampath1821@gmail.com\nSujatha Nagar,Pendurthi,Visakhapatnam\n Developed interactive machine learning web applications using Streamlit,\nintegrating Python-based models with a user-friendly interface\nGained practical experience in Linux environments for AI/ML workflows, including\ncommand-line operations and environment management\nParticipated in a Technical Hackathon at Andhra University, collaborating with a\nteam to design and present a technology-based solution within a limited time.\nParticipated in Problem solving through c++ and got shortlisted for final round by\nprogram conducted by IITBombay through Bodhitree",
+        "skills": [],
+        "job_matches": [
+            {
+                "job_id": 3,
+                "job_title": "AI/ML Engineer",
+                "similarity": 0.1839,
+                "similarity_percentage": 18.39,
+                "priority": 4,
+                "demand": 5,
+                "required_skills": "Python, Machine Learning, NumPy, Pandas, Scikit-learn"
+            },
+            {
+                "job_id": 2,
+                "job_title": "Backend Developer",
+                "similarity": 0.0669,
+                "similarity_percentage": 6.69,
+                "priority": 5,
+                "demand": 4,
+                "required_skills": "Python, Flask, SQL, REST API"
+            },
+            {
+                "job_id": 4,
+                "job_title": "Data Analyst",
+                "similarity": 0.0611,
+                "similarity_percentage": 6.11,
+                "priority": 3,
+                "demand": 3,
+                "required_skills": "Python, SQL, Pandas, Excel, Power BI"
+            },
+            {
+                "job_id": 1,
+                "job_title": "Frontend Developer",
+                "similarity": 0.0335,
+                "similarity_percentage": 3.35,
+                "priority": 5,
+                "demand": 5,
+                "required_skills": "React, JavaScript, HTML, CSS, Tailwind"
+            }
+        ]
+    }
+]
